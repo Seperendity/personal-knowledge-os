@@ -1,58 +1,131 @@
 # Personal Knowledge OS
 
-这是一个 public-safe 的个人知识体系脚手架。它的目标不是保存资料，而是把长期阅读、研究和对话沉淀成可复用的判断框架、问题树、系统设计和输出。
+A Markdown-first scaffold for building a long-term personal knowledge system with
+AI agents.
 
-第一版以「自动科研」作为样例主题：不直接写运行代码，而是先把知识体系和未来代码系统的顶层框架设计清楚。后续真正写代码时，应按这里的模块边界、状态流、评估机制和人类介入点来填充。
+Personal Knowledge OS is an experiment in turning reading, research, and
+conversation into durable knowledge assets: maps, claims, questions, source
+notes, system designs, and reusable outputs. The first reference domain is
+**auto-research**: how AI agents can assist the scientific workflow while keeping
+human judgment, evaluation, and traceability in the loop.
 
-## Design Thesis
+## Status
 
-知识体系由三层组成：
+This repository is an early scaffold. It does not contain executable agent code
+yet. The current focus is to define the knowledge architecture, maintenance
+protocol, and auto-research system design before implementation begins.
 
-- `sources/`: 对外部材料的公开安全提炼，保留来源和局限。
-- `domains/`: 稳定知识地图，按主题组织概念、问题、系统框架和失败模式。
-- `framework/`: 维护这个知识体系的方法论，包括生命周期、协作协议和公开边界。
+## Why This Exists
 
-人和 agent 的分工：
+Most personal knowledge bases become either raw archives or scattered notes.
+This project takes a different stance:
 
-- 人负责判断优先级、确认结论、决定公开边界。
-- agent 负责阅读、提炼、链接、复盘、更新地图。
-- 原始材料不是知识，经过结构化后的概念、论点、反例、验证路径和输出才进入稳定页面。
+- raw material is input, not knowledge;
+- stable knowledge should be source-grounded and revisable;
+- agents should maintain maps, links, reviews, and update suggestions;
+- human judgment should decide priority, interpretation, and publication;
+- research workflows should be explicit enough to become software later.
 
-## Structure
+## Core Ideas
+
+The repository is organized around three layers:
+
+- `sources/` records concise, source-grounded notes from papers, courses,
+  essays, talks, and codebases.
+- `domains/` maintains stable knowledge maps by topic, including research,
+  economics, and auto-research.
+- `framework/` defines the operating principles for maintaining the knowledge
+  system itself.
+
+The auto-research track uses four anchor references:
+
+- Nature: `Towards end-to-end automation of AI research`
+- Google Research: `AI co-scientist`
+- `agentic-ai-system-course`
+- Andrej Karpathy's LLM Wiki notes
+
+## Repository Layout
 
 ```text
 .
-├── AGENTS.md
-├── CLAUDE.md
-├── index.md
-├── log.md
-├── references.md
-├── framework/
-├── domains/
-├── sources/
-├── templates/
-├── inbox/
-├── cards/
-├── questions/
-└── outputs/
+├── AGENTS.md                         # Agent collaboration protocol
+├── CLAUDE.md                         # Claude/Codex entrypoint
+├── index.md                          # Global knowledge map
+├── log.md                            # Structural update log
+├── references.md                     # External reference index
+├── framework/                        # Knowledge-system methodology
+├── domains/                          # Stable domain maps and topic frameworks
+├── sources/                          # Public source notes
+├── templates/                        # Reusable note/review templates
+├── inbox/                            # Temporary intake notes
+├── cards/                            # Future reusable atomic cards
+├── questions/                        # Long-running open questions
+└── outputs/                          # Essays, reports, talks, and syntheses
 ```
 
-核心入口：
+Important entry points:
 
-- `index.md`: 全局知识地图。
-- `framework/vision.md`: 这个仓库为什么存在。
-- `framework/knowledge-lifecycle.md`: 新材料如何变成稳定知识。
-- `domains/research/auto-research/overview.md`: 自动科研主题入口。
-- `domains/research/auto-research/code-architecture.md`: 未来自动科研代码系统的架构原则。
+- `framework/vision.md` explains the project philosophy.
+- `framework/knowledge-lifecycle.md` defines how material becomes knowledge.
+- `domains/research/map.md` is the research domain map.
+- `domains/research/auto-research/overview.md` introduces the auto-research
+  track.
+- `domains/research/auto-research/code-architecture.md` sketches the future
+  code architecture for an auto-research agent system.
 
-## Working Loop
+## Auto-Research Track
 
-1. 新材料先进 `inbox/` 或直接交给 agent。
-2. agent 先读 `AGENTS.md`、`index.md`、相关 `domains/*/map.md` 和 `sources/`。
-3. 对材料做 source note，再提炼到 domain map 或主题页面。
-4. 每次重要讨论结束后输出 `Summary / New Concepts / Claims / Open Questions / Suggested Updates`。
-5. 结构性更新写入 `log.md`。
+The auto-research scaffold is not a paper-generation toy. It is a design for a
+verifiable research loop:
 
-## Public Boundary
+```text
+question
+  -> idea archive
+  -> literature / proximity check
+  -> experiment plan
+  -> experiment tree
+  -> metrics, figures, and artifacts
+  -> reviewer ensemble
+  -> meta-review
+  -> human gate
+  -> domain knowledge update or output
+```
 
-这个仓库按可公开分享标准维护。不要提交私人聊天原文、账号信息、密钥、未清理原始材料、未授权全文 PDF 或实验运行产物。
+The current design covers:
+
+- multi-agent roles such as supervisor, generation, reflection, ranking,
+  evolution, literature grounding, experimenter, reviewer, and meta-reviewer;
+- future modules such as harness, orchestrator, idea archive, experiment tree,
+  artifact store, reviewer system, human gate, and observability;
+- evaluation patterns including novelty checks, ablations, replication,
+  figure review, reviewer ensembles, and meta-review;
+- failure modes including naive ideas, weak experiments, implementation drift,
+  misleading figures, hallucinated citations, and review-system overload.
+
+## Working With This Repository
+
+For a new reading or research session:
+
+1. Start from `index.md`.
+2. Read the relevant domain map under `domains/`.
+3. Add or update a source note under `sources/`.
+4. Promote stable insights into the relevant domain page.
+5. Record structural changes in `log.md`.
+
+For agent-assisted updates, follow `AGENTS.md`. Each meaningful session should
+end with:
+
+- `Summary`
+- `New Concepts`
+- `Claims`
+- `Open Questions`
+- `Suggested Updates`
+
+## Roadmap
+
+- Refine the auto-research framework through additional source notes.
+- Add concrete examples of source-to-synthesis updates.
+- Expand the research and economics maps.
+- Decide the implementation stack for the future auto-research agent scaffold.
+- Add executable code only after the architecture and evaluation contract are
+  stable.
