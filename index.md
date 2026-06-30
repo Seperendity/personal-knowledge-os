@@ -2,21 +2,16 @@
 
 这个文件是全局入口。它帮助下一次讨论快速定位：当前主题是什么、知识如何组织、下一步该更新哪里。
 
-## System Framework
+## Operating Model
 
-入口：`framework/vision.md`
+入口：`framework/operating-model.md`
 
-当前方法论：
+核心方法论：
 
 - 知识不是原始材料，而是经过提炼、链接、验证和复盘后的结构。
-- 仓库按 public-safe 标准维护，私人材料和未审核大文件默认不提交。
-- agent 的职责不是生成更多文字，而是维护地图、追踪来源、暴露问题和提出更新。
-
-关键文件：
-
-- `framework/knowledge-lifecycle.md`
-- `framework/maintenance-protocol.md`
-- `framework/public-boundary.md`
+- 先维护地图，再拆分卡片。
+- 重要判断必须能追溯来源、证据或人类确认。
+- agent 维护地图、追踪来源、暴露问题和提出更新；人负责判断。
 
 ## Domains
 
@@ -41,13 +36,9 @@
 
 当前框架：
 
-- `source-synthesis.md`: 四类参考材料的综合提炼。
-- `code-architecture.md`: 未来代码系统的模块边界。
-- `agent-roles.md`: 多 agent 角色与人类介入点。
-- `workflows.md`: 从问题到报告的闭环流程。
-- `evaluation-and-review.md`: 质量评估和审稿机制。
-- `failure-modes.md`: 已知失败模式。
-- `safety-and-ethics.md`: 安全和公开边界。
+- `architecture.md`: 未来 agent/code 系统的模块、角色和状态。
+- `quality-control.md`: 评估目标、review pattern、失败模式和 acceptance rule。
+- `sources/*.md`: 参考材料的来源提炼。
 
 ### Economics
 

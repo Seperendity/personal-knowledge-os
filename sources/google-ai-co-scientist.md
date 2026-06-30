@@ -27,6 +27,6 @@ Google AI co-scientist 的核心启发是多 agent 科研协作。系统不是�
 
 ## Links
 
-- `domains/research/auto-research/agent-roles.md`
-- `domains/research/auto-research/evaluation-and-review.md`
-- `domains/research/auto-research/workflows.md`
+- `domains/research/auto-research/overview.md`
+- `domains/research/auto-research/architecture.md`
+- `domains/research/auto-research/quality-control.md`

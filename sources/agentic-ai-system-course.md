@@ -26,6 +26,6 @@ URL: https://github.com/bryanyzhu/agentic-ai-system-course
 
 ## Links
 
-- `domains/research/auto-research/code-architecture.md`
-- `framework/maintenance-protocol.md`
-- `domains/research/auto-research/workflows.md`
+- `framework/operating-model.md`
+- `domains/research/auto-research/architecture.md`
+- `domains/research/auto-research/quality-control.md`

@@ -10,6 +10,11 @@
 
 自动科研是第一版核心主题。它研究 AI 如何参与科研流程，也为个人知识体系提供 agent 维护方法论。
 
+核心文档：
+
+- `auto-research/architecture.md`
+- `auto-research/quality-control.md`
+
 ### Research Validation
 
 关注科研结论如何被验证：

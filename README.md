@@ -34,8 +34,7 @@ The repository is organized around three layers:
   essays, talks, and codebases.
 - `domains/` maintains stable knowledge maps by topic, including research,
   economics, and auto-research.
-- `framework/` defines the operating principles for maintaining the knowledge
-  system itself.
+- `framework/` defines the operating model for maintaining the knowledge system.
 
 The auto-research track uses four anchor references:
 
@@ -53,7 +52,7 @@ The auto-research track uses four anchor references:
 ├── index.md                          # Global knowledge map
 ├── log.md                            # Structural update log
 ├── references.md                     # External reference index
-├── framework/                        # Knowledge-system methodology
+├── framework/                        # Knowledge-system operating model
 ├── domains/                          # Stable domain maps and topic frameworks
 ├── sources/                          # Public source notes
 ├── templates/                        # Reusable note/review templates
@@ -65,13 +64,13 @@ The auto-research track uses four anchor references:
 
 Important entry points:
 
-- `framework/vision.md` explains the project philosophy.
-- `framework/knowledge-lifecycle.md` defines how material becomes knowledge.
+- `framework/operating-model.md` defines the project philosophy and maintenance
+  protocol.
 - `domains/research/map.md` is the research domain map.
 - `domains/research/auto-research/overview.md` introduces the auto-research
   track.
-- `domains/research/auto-research/code-architecture.md` sketches the future
-  code architecture for an auto-research agent system.
+- `domains/research/auto-research/architecture.md` sketches the future
+  auto-research agent system.
 
 ## Auto-Research Track
 
@@ -97,10 +96,8 @@ The current design covers:
   evolution, literature grounding, experimenter, reviewer, and meta-reviewer;
 - future modules such as harness, orchestrator, idea archive, experiment tree,
   artifact store, reviewer system, human gate, and observability;
-- evaluation patterns including novelty checks, ablations, replication,
-  figure review, reviewer ensembles, and meta-review;
-- failure modes including naive ideas, weak experiments, implementation drift,
-  misleading figures, hallucinated citations, and review-system overload.
+- quality-control patterns such as novelty checks, ablations, replication,
+  figure review, reviewer ensembles, meta-review, and failure-mode tracking.
 
 ## Working With This Repository
 

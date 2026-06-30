@@ -25,6 +25,5 @@ Karpathy LLM Wiki 的启发是：LLM 时代的知识库应当是一个被持续�
 
 ## Links
 
-- `framework/vision.md`
-- `framework/knowledge-lifecycle.md`
-- `framework/maintenance-protocol.md`
+- `framework/operating-model.md`
+- `index.md`

@@ -7,11 +7,10 @@
 开始工作前先读：
 
 1. `index.md`
-2. `framework/vision.md`
-3. `framework/knowledge-lifecycle.md`
-4. 当前任务相关的 `domains/*/map.md` 或主题目录
-5. 相关 `sources/*.md`
-6. 最近的 `log.md`
+2. `framework/operating-model.md`
+3. 当前任务相关的 `domains/*/map.md` 或主题目录
+4. 相关 `sources/*.md`
+5. 最近的 `log.md`
 
 如果上下文不足，先给出最小必要假设，并标明哪些判断需要用户确认。
 
@@ -43,7 +42,7 @@
 
 1. `index.md`: 全局地图和主题关系。
 2. `domains/*/map.md`: 领域稳定地图。
-3. 主题目录中的 overview / workflow / architecture / evaluation 文档。
+3. 主题目录中的 overview / architecture / quality-control 文档。
 4. `sources/`: 新材料的公开安全提炼。
 5. `questions/`、`cards/`、`outputs/`: 只有内容足够稳定或可复用时再拆出。
 

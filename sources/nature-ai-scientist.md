@@ -34,7 +34,6 @@ Local input: `/home/chen/下载/s41586-026-10265-5.pdf`
 
 ## Links
 
-- `domains/research/auto-research/source-synthesis.md`
-- `domains/research/auto-research/code-architecture.md`
-- `domains/research/auto-research/evaluation-and-review.md`
-- `domains/research/auto-research/failure-modes.md`
+- `domains/research/auto-research/overview.md`
+- `domains/research/auto-research/architecture.md`
+- `domains/research/auto-research/quality-control.md`
