@@ -44,7 +44,7 @@
 2. `domains/*/map.md`: 领域稳定地图。
 3. 主题目录中的 overview / architecture / quality-control 文档。
 4. `sources/`: 新材料的公开安全提炼。
-5. `questions/`、`cards/`、`outputs/`: 只有内容足够稳定或可复用时再拆出。
+5. `templates/`: 只有当某种写作结构会被反复使用时再更新。
 
 不要过早把知识切得太碎。第一版宁可维护少量高质量页面，也不要制造大量空卡片。
 

@@ -44,7 +44,9 @@ entry point, source note, reusable template, or output.
 - `domains/`: stable maps and topic frameworks.
 - `templates/`: reusable structures for source notes, claims, questions, and
   reviews.
-- `outputs/`: polished essays, reports, talks, and syntheses.
+
+Add new top-level directories only when they contain real content. For example,
+create `outputs/` when polished essays, reports, talks, or syntheses exist.
 
 ## Guardrails
 

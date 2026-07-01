@@ -55,11 +55,7 @@ The auto-research track uses four anchor references:
 ├── framework/                        # Knowledge-system operating model
 ├── domains/                          # Stable domain maps and topic frameworks
 ├── sources/                          # Public source notes
-├── templates/                        # Reusable note/review templates
-├── inbox/                            # Temporary intake notes
-├── cards/                            # Future reusable atomic cards
-├── questions/                        # Long-running open questions
-└── outputs/                          # Essays, reports, talks, and syntheses
+└── templates/                        # Reusable note/review templates
 ```
 
 Important entry points:
@@ -123,6 +119,7 @@ end with:
 - Refine the auto-research framework through additional source notes.
 - Add concrete examples of source-to-synthesis updates.
 - Expand the research and economics maps.
+- Add `outputs/` only when polished essays, reports, or syntheses exist.
 - Decide the implementation stack for the future auto-research agent scaffold.
 - Add executable code only after the architecture and evaluation contract are
   stable.

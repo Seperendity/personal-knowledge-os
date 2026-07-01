@@ -5,6 +5,7 @@
 - 精简 v2 框架：将 `framework/` 收敛为 `operating-model.md`。
 - 将自动科研主题从 7 个拆分文档收敛为 `overview.md`、`architecture.md`、`quality-control.md`。
 - 删除重复的 source synthesis、workflow、agent roles、evaluation、failure modes、safety 分散入口，保留 source notes 作为来源层。
+- 删除空占位目录 `inbox/`、`cards/`、`questions/`、`outputs/`，保留最小公开结构。
 
 ## 2026-06-30
 
