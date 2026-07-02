@@ -22,6 +22,10 @@ local/
 inbox/raw/
 inbox/private/
 inbox/conversations/
+sessions/raw/
+sessions/private/
+sources/raw/
+sources/private/
 
 # Unreviewed source files and large binaries
 *.pdf

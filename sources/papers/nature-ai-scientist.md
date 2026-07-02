@@ -35,5 +35,5 @@ Local input: `/home/chen/下载/s41586-026-10265-5.pdf`
 ## Links
 
 - `domains/research/auto-research/overview.md`
-- `domains/research/auto-research/architecture.md`
-- `domains/research/auto-research/quality-control.md`
+- `domains/research/auto-research/literature-map.md`
+- `domains/research/auto-research/synthesis.md`

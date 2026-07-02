@@ -1,47 +1,51 @@
 # Personal Knowledge OS
 
-A Markdown-first scaffold for building a long-term personal knowledge system with
-AI agents.
+A Markdown-first system for building durable personal knowledge maps from
+papers, books, courses, web research, and daily conversations with AI agents.
 
-Personal Knowledge OS is an experiment in turning reading, research, and
-conversation into durable knowledge assets: maps, claims, questions, source
-notes, system designs, and reusable outputs. The first reference domain is
-**auto-research**: how AI agents can assist the scientific workflow while keeping
-human judgment, evaluation, and traceability in the loop.
+The goal is not to collect more notes. The goal is to turn repeated questions
+into a personal cognitive map: concepts, mechanisms, source-grounded claims,
+counterexamples, open questions, and links across domains such as economics,
+history, and research.
 
 ## Status
 
-This repository is an early scaffold. It does not contain executable agent code
-yet. The current focus is to define the knowledge architecture, maintenance
-protocol, and auto-research system design before implementation begins.
+This repository is an early knowledge-system scaffold. It does not contain
+executable agent code. The current focus is the operating model, domain maps,
+source-note structure, and agent collaboration protocol.
+
+Auto-research is kept as the first worked example because it is a complex topic
+with papers, system descriptions, engineering patterns, and quality-control
+questions. It is not the main purpose of the repository.
 
 ## Why This Exists
 
-Most personal knowledge bases become either raw archives or scattered notes.
-This project takes a different stance:
+Most personal knowledge bases fail in one of two ways: they become raw archives,
+or they become scattered summaries with no durable structure. This repository
+takes a stricter stance:
 
 - raw material is input, not knowledge;
-- stable knowledge should be source-grounded and revisable;
-- agents should maintain maps, links, reviews, and update suggestions;
-- human judgment should decide priority, interpretation, and publication;
-- research workflows should be explicit enough to become software later.
+- a conversation is useful only if it changes a map, a claim, a question, or a
+  source note;
+- stable knowledge should stay source-grounded, revisable, and connected;
+- AI agents should help ask better questions, expose assumptions, maintain
+  links, and suggest updates;
+- human judgment decides what matters, what is credible, and what should be
+  promoted into the long-term map.
 
-## Core Ideas
+## Knowledge-Building Loop
 
-The repository is organized around three layers:
+```text
+question / paper / conversation
+  -> curated session note
+  -> source note when external material matters
+  -> domain map update
+  -> synthesis, claim, or open question
+  -> next conversation with better context
+```
 
-- `sources/` records concise, source-grounded notes from papers, courses,
-  essays, talks, and codebases.
-- `domains/` maintains stable knowledge maps by topic, including research,
-  economics, and auto-research.
-- `framework/` defines the operating model for maintaining the knowledge system.
-
-The auto-research track uses four anchor references:
-
-- Nature: `Towards end-to-end automation of AI research`
-- Google Research: `AI co-scientist`
-- `agentic-ai-system-course`
-- Andrej Karpathy's LLM Wiki notes
+This loop is intentionally small. It should make tomorrow's question sharper
+than today's, not produce a large folder of disconnected files.
 
 ## Repository Layout
 
@@ -54,72 +58,70 @@ The auto-research track uses four anchor references:
 ├── references.md                     # External reference index
 ├── framework/                        # Knowledge-system operating model
 ├── domains/                          # Stable domain maps and topic frameworks
-├── sources/                          # Public source notes
+├── sources/                          # Public source notes, grouped by source type
+├── sessions/                         # Curated conversation takeaways
 └── templates/                        # Reusable note/review templates
 ```
 
 Important entry points:
 
-- `framework/operating-model.md` defines the project philosophy and maintenance
-  protocol.
-- `domains/research/map.md` is the research domain map.
-- `domains/research/auto-research/overview.md` introduces the auto-research
-  track.
-- `domains/research/auto-research/architecture.md` sketches the future
-  auto-research agent system.
+- `framework/operating-model.md` defines the maintenance rules.
+- `AGENTS.md` defines how an AI partner should question, answer, and update the
+  repository.
+- `index.md` is the global map across domains.
+- `domains/economics/map.md`, `domains/history/map.md`, and
+  `domains/research/map.md` are current domain entry points.
+- `domains/research/auto-research/overview.md` is the first worked example of a
+  topic-level literature map.
+- `sessions/README.md` explains how daily conversations should be distilled.
 
-## Auto-Research Track
+## Source Notes
 
-The auto-research scaffold is not a paper-generation toy. It is a design for a
-verifiable research loop:
+`sources/` stores concise, public-safe notes about external material. Raw PDFs,
+private notes, long excerpts, and unreviewed files stay out of the repository.
 
-```text
-question
-  -> idea archive
-  -> literature / proximity check
-  -> experiment plan
-  -> experiment tree
-  -> metrics, figures, and artifacts
-  -> reviewer ensemble
-  -> meta-review
-  -> human gate
-  -> domain knowledge update or output
-```
+Current source-note groups:
 
-The current design covers:
+- `sources/papers/` for papers and preprints.
+- `sources/courses/` for courses and structured learning material.
+- `sources/articles/` for blogs, essays, gists, and public web material.
 
-- multi-agent roles such as supervisor, generation, reflection, ranking,
-  evolution, literature grounding, experimenter, reviewer, and meta-reviewer;
-- future modules such as harness, orchestrator, idea archive, experiment tree,
-  artifact store, reviewer system, human gate, and observability;
-- quality-control patterns such as novelty checks, ablations, replication,
-  figure review, reviewer ensembles, meta-review, and failure-mode tracking.
+Source notes should explain what a source contributes, where it is limited, and
+which domain maps it changes.
 
 ## Working With This Repository
 
-For a new reading or research session:
+For a new learning or research session:
 
-1. Start from `index.md`.
-2. Read the relevant domain map under `domains/`.
-3. Add or update a source note under `sources/`.
-4. Promote stable insights into the relevant domain page.
-5. Record structural changes in `log.md`.
+1. Start from `index.md` and the relevant `domains/*/map.md`.
+2. If the session produces durable insight, create or update a curated note in
+   `sessions/`.
+3. If external material matters, add or update a source note in `sources/`.
+4. Promote stable concepts, claims, and open questions into the relevant domain
+   map.
+5. Update `log.md` when the structure or core map changes.
 
-For agent-assisted updates, follow `AGENTS.md`. Each meaningful session should
-end with:
+For agent-assisted work, follow `AGENTS.md`. The agent should not only answer a
+question; it should also help identify the deeper concept, the evidence, the
+counterexample, and the next question worth asking.
 
-- `Summary`
-- `New Concepts`
-- `Claims`
-- `Open Questions`
-- `Suggested Updates`
+## Current Domains
+
+- Economics: cycles, policy transmission, debt, productivity, industry, and AI's
+  economic implications.
+- History: chronology, causality, institutions, contingency, source quality, and
+  historical interpretation.
+- Research: paper reading, experimental design, scientific validation, writing,
+  and agent-assisted research.
+
+Auto-research sits inside the research domain as a worked example of how to map
+a complicated research thread without turning the whole repository into an
+agent-system project.
 
 ## Roadmap
 
-- Refine the auto-research framework through additional source notes.
-- Add concrete examples of source-to-synthesis updates.
-- Expand the research and economics maps.
-- Add `outputs/` only when polished essays, reports, or syntheses exist.
-- Decide the implementation stack for the future auto-research agent scaffold.
-- Add executable code only after the architecture and evaluation contract are
-  stable.
+- Use daily sessions to grow domain maps instead of accumulating raw chat logs.
+- Expand economics and history maps through concrete questions.
+- Refine the auto-research literature map as a worked example.
+- Add more source notes from papers, books, courses, and public references.
+- Add polished outputs only when a synthesis is mature enough to be reused.

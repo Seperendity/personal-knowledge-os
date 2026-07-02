@@ -1,5 +1,14 @@
 # Log
 
+## 2026-07-02
+
+- 将仓库重新定位为个人知识体系系统，而不是 auto-research agent/code scaffold。
+- 新增 `sessions/` 作为每日对话后的精炼沉淀层，保留 `domains/` 作为稳定知识地图层。
+- 将 auto-research 调整为科研领域下的 worked example，并把 `architecture.md` / `quality-control.md` 改为 `literature-map.md` / `synthesis.md`。
+- 新增 `domains/history/map.md`，让框架能承接历史主题。
+- 将 `sources/` 按来源类型整理为 `papers/`、`courses/`、`articles/`。
+- 重写 `AGENTS.md`，吸收 `agentic-ai-system-course` 的伴学协议、追问式学习和记忆策展思想。
+
 ## 2026-06-30
 
 - 精简 v2 框架：将 `framework/` 收敛为 `operating-model.md`。

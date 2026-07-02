@@ -14,6 +14,8 @@ Local input:
 
 ## Claims
 
+## Map Updates
+
 ## Open Questions
 
 ## Links

@@ -10,7 +10,7 @@
 
 ## Failure Modes
 
-## Public Boundary Check
+## Repository Safety Check
 
 ## Suggested Updates
 

@@ -27,3 +27,4 @@ Karpathy LLM Wiki 的启发是：LLM 时代的知识库应当是一个被持续�
 
 - `framework/operating-model.md`
 - `index.md`
+- `sessions/README.md`
